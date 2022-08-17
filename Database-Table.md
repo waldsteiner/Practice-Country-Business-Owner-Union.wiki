@@ -6,8 +6,7 @@
 
 ***
 
-Member
-
+MEMBER
 Field | Data Type | Default Value | Explanation | Extra
 -- | -- | -- | -- | --
 id | int | notnull | 회원 식별자 | auto_increment
@@ -20,8 +19,9 @@ phone | varchar | NotNull | 회원 전화번호 |  
 ownCompanyId | int | NotNull | 소유 회사의 아이디 |  
 memberStatus | varchar | NotNull | 회원 상태 |
 
+***
 
-Company
+COMPANY
 Field | Data Type | Default Value | Explanation | Extra
 -- | -- | -- | -- | --
 id | int | notnull | 회사 식별자 | auto_increment
@@ -30,18 +30,22 @@ companyRegistrationNumber | varchar | NotNull | 사업자 등록 번호 |  
 companyTypeId | int | NotNull | 회사 업종 분류 코드 |  
 companyLocationId | int | NotNull | 회사 지역 분류 코드 |  
 
+***
 
-Industry
+INDUSTRY
 Field | Data Type | Default Value | Explanation | Extra
 -- | -- | -- | -- | --
 id | int | notnull | 업종 식별자 | auto_increment
 industryName | varchar | NotNull | 업종 이름 |  
 industryId | int | NotNull | 업종 ID |  
 
+***
 
-Location
+LOCATION
 Field | Data Type | Default Value | Explanation | Extra
 -- | -- | -- | -- | --
 id | int | notnull | 지역 식별자 | auto_increment
 locationName | varchar | NotNull | 지역 이름 |  
 locationId | int | NotNull | 지역 ID |   
+
+***
