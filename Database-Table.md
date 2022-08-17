@@ -1,6 +1,7 @@
 [Practice-Country-Business-Owner-Union] Database Table
 
-<img width="913" alt="스크린샷 2022-08-17 오후 11 51 15" src="https://user-images.githubusercontent.com/100819119/185171232-f89f2cf1-f5f6-45c2-b8bb-505686920d13.png">
+<img width="916" alt="스크린샷 2022-08-17 오후 11 55 16" src="https://user-images.githubusercontent.com/100819119/185172262-e3c49dbf-e9ab-405a-87da-b5797653a5f2.png">
+
 
 
 
