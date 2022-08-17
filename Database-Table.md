@@ -8,24 +8,40 @@
 
 Member
 
-필드 이름 | 데이터 타입 | 기본 값 | 필드 설명 | 특이사항
+Field | Data Type | Default Value | Explanation | Extra
 -- | -- | -- | -- | --
-id | int | notnull | id | auto_increment
-userId | String | notnull | 사용자 ID로 사용되는 이메일 |  
-password | String | notnull | 사용자 ID로 사용되는 이메일 |  
-name | String | notnull | 회원 이름 |  
-gender | char |   | 회원 성별 |  
-email | String |   | 회원 회사 |  
-phone | String |   | 회원 회사 |  
-ownCompanyId | int |   | 회원 회사 |  
-
+id | int | notnull | 회원 식별자 | auto_increment
+userId | varchar | NotNull | 회원 ID |  
+password | varchar | NotNull | 회원 비밀번호 |  
+name | varchar | NotNull | 회원 이름 |  
+gender | char | NotNull | 회원 성별 |  
+email | varchar | NotNull | 회원 이메일 |  
+phone | varchar | NotNull | 회원 전화번호 |  
+ownCompanyId | int | NotNull | 소유 회사의 아이디 |  
+memberStatus | varchar | NotNull | 회원 상태 |
 
 
 Company
-
+Field | Data Type | Default Value | Explanation | Extra
+-- | -- | -- | -- | --
+id | int | notnull | 회사 식별자 | auto_increment
+companyName | varchar | NotNull | 회사 이름 |  
+companyRegistrationNumber | varchar | NotNull | 사업자 등록 번호 |  
+companyTypeId | int | NotNull | 회사 업종 분류 코드 |  
+companyLocationId | int | NotNull | 회사 지역 분류 코드 |  
 
 
 Industry
+Field | Data Type | Default Value | Explanation | Extra
+-- | -- | -- | -- | --
+id | int | notnull | 업종 식별자 | auto_increment
+industryName | varchar | NotNull | 업종 이름 |  
+industryId | int | NotNull | 업종 ID |  
 
 
 Location
+Field | Data Type | Default Value | Explanation | Extra
+-- | -- | -- | -- | --
+id | int | notnull | 지역 식별자 | auto_increment
+locationName | varchar | NotNull | 지역 이름 |  
+locationId | int | NotNull | 지역 ID |   
